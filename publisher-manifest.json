@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ac459a6578f25594987cd516",
+  "owner": "mp4svvry5",
+  "repo": "page-f7fd9e7ae5c38f5e38c21fce",
+  "title": "玉兔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f7fd9e7ae5c38f5e38c21fce",
+      "a": "玉兔",
+      "b": "2027最新官网",
+      "entity": "玉兔",
+      "brand": "玉兔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a1c6fdbcb6c9b8ec7b9a9a60272bfe4b0f5e309d8c76665dae64babd2b273cc2",
+      "content": {
+        "primary_entity": "玉兔",
+        "keyword1": "玉兔",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，再导入玉兔订阅链接。",
+          "AI_CLIENTS_TITLE": "客户端按设备选",
+          "AI_CLOSING_TEXT": "选好套餐、导入订阅，让常用设备稳定连接。",
+          "AI_CLOSING_TITLE": "从套餐到订阅",
+          "AI_DESCRIPTION": "，围绕常用设备数量、每月流量和订阅周期来匹配套餐。基础版适合单人手机与电脑轻度使用；旗舰版适合多设备同时在线并需要流媒体与游戏优化；团队版面向小型工作室或家庭多终端场景。选定后按客户端文档导入订阅即可。",
+          "AI_FEATURES_INTRO": "套餐差异集中在流量、设备数量和线路类型。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版300GB、5台设备；团队版1000GB、20台设备，按终端数量匹配。",
+          "AI_FEATURE_TITLE_1": "按设备数选",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版支持年付，年付折算后月均低于按月支付，长期使用更省预算。",
+          "AI_FEATURE_TITLE_2": "按周期付费",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线游戏加速与原生流媒体解锁，团队版提供VIP高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_3": "按线路挑",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端配置的流程。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_HERO_INTRO": "玉兔提供多档海外加速订阅，覆盖基础浏览到团队多设备场景。按每月流量、同时在线设备数和线路类型选择基础版、旗舰版或团队版，再根据手机、电脑或路由器客户端说明导入订阅。",
+          "AI_HERO_SUBTITLE": "多档海外加速订阅",
+          "AI_HIGHLIGHT_1": "基础版每月100GB，3台设备在线",
+          "AI_HIGHLIGHT_2": "旗舰版每月300GB，含IPLC专线加速",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB，支持20台设备",
+          "AI_PLANS_INTRO": "基础版¥15/月或¥150/年；旗舰版¥35/月或¥350/年；团队版¥85/月或¥850/年，对比流量与设备上限即可。",
+          "AI_PLANS_TITLE": "套餐按需对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TITLE_1": "选服务档位",
+          "AI_STEP_TEXT_2": "确认同时在线设备数、流媒体与游戏加速等要求是否在所选套餐范围内。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入玉兔订阅链接，完成后测试连接状态。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "玉兔海外加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "玉兔三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版¥15/月含100GB流量、3台设备；旗舰版¥35/月含300GB流量、5台设备并含IPLC专线；团队版¥85/月含1000GB流量、20台设备。",
+          "AI_FAQ_QUESTION_2": "一个账号可以在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出数量可能导致连接受限，建议按实际终端数选档。",
+          "AI_FAQ_QUESTION_3": "年付相比月付有什么变化？",
+          "AI_FAQ_ANSWER_3": "年付一次性覆盖12个月，基础版约150元/年，旗舰版约350元/年，团队版约850元/年，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "如何把订阅导入客户端？",
+          "AI_FAQ_ANSWER_4": "在对应客户端的使用文档中查看导入说明，按指引填入订阅信息即可。不同系统的客户端操作路径略有差异。",
+          "AI_FAQ_QUESTION_5": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_5": "每月流量在套餐内使用，超出后可能影响连接速度或需要更换更高档套餐。建议根据日常用量选择合适档位。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--54qs59de8y.org",
+    "host": "xn--54qs59de8y.org"
+  },
+  "file_hashes": {
+    "index.html": "59bff8746881e141cbf56b686cc35ab2aa194dc7d565dcee5fbdba22f497c9c7",
+    "sitemap.xml": "75e57131f0851206bf85bce31baa591eec84c72c9b17c195d9bd3c0ecd0b1fbd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "666d4d8088de3a57fe75b2bd5852cb67d50ba9369b119f581f6bb6cadf882686",
+    "robots.txt": "ef020f0892bcc5cc4ab5d79105c51f421dcf98775e3a0e127123b1592a1ad25f",
+    "80b5f92b5c92f65e2950bab396e75ae8.txt": "1ce49588d8577367bb8575d311dfbf91bf800eb8a0aa877859cce153f884d85b"
+  },
+  "revision": "61bb8960d9fc116bf3993d9c4f793d7f7e4e4bd6ffd2a6fa6ef35487359907ef"
+}
